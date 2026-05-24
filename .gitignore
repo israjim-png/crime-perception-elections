@@ -1,0 +1,20 @@
+# Python & Bytecode Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+
+# IDE & Editor Settings
+.vscode/
+.cursor/
+
+# Project Data Guardrails (Never Track Data Files to GitHub)
+data/raw/*
+data/processed/*
+output/*
+
+# Re-include gitkeep files to maintain folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!output/.gitkeep
